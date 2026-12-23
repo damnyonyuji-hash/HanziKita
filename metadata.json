@@ -1,0 +1,8 @@
+{
+  "name": "Belajar bahasa china",
+  "description": "Tempat belajar bahasa Mandarin bertahap mulai dari Pinyin, nada, Hanzi dasar, hingga kosakata HSK 1 lengkap dengan suara pelafalan, latihan menulis, dan kuis interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
